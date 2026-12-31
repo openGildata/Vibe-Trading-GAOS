@@ -1,0 +1,892 @@
+[
+ {
+  "id": "1bbcad29320f",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688015.SH', '000005.SZ', 'H00922.CSI', '000922.CSI'], 'lookback': 5}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688015.SH\", \"000005.SZ\", \"H00922.CSI\", \"000922.CSI\"], \"lookback\": 5}",
+  "code_hash": "89590adf97abe0bc",
+  "created_at": "1794288100.0",
+  "strategy_name": "合成策略样本 000（ai）"
+ },
+ {
+  "id": "042896dc1966",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300010.SZ', '920006.BJ', '000922.CSI', '930955.CSI'], 'lookback': 6}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300010.SZ\", \"920006.BJ\", \"000922.CSI\", \"930955.CSI\"], \"lookback\": 6}",
+  "code_hash": "5fadd7820794f1bc",
+  "created_at": "1794288101.0",
+  "strategy_name": "合成策略样本 001（ai）"
+ },
+ {
+  "id": "dba0082ec68e",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300007.SZ', '600019.SH', '930955.CSI', 'H00922.CSI'], 'lookback': 7}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300007.SZ\", \"600019.SH\", \"930955.CSI\", \"H00922.CSI\"], \"lookback\": 7}",
+  "code_hash": "79cb51f94b0d58aa",
+  "created_at": "1794288102.0",
+  "strategy_name": "合成策略样本 002（ai）"
+ },
+ {
+  "id": "dfd5922f5aa9",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000007.SZ', '000002.SZ', 'H00921.CSI'], 'lookback': 8}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000007.SZ\", \"000002.SZ\", \"H00921.CSI\"], \"lookback\": 8}",
+  "code_hash": "8ff213ce9175eb23",
+  "created_at": "1794288103.0",
+  "strategy_name": "合成策略样本 003（ai）"
+ },
+ {
+  "id": "8c09b37123eb",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300010.SZ', '000004.SZ', 'H00922.CSI'], 'lookback': 9}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300010.SZ\", \"000004.SZ\", \"H00922.CSI\"], \"lookback\": 9}",
+  "code_hash": "a9b1d6db3716d0eb",
+  "created_at": "1794288104.0",
+  "strategy_name": "合成策略样本 004（ai）"
+ },
+ {
+  "id": "c1db13ab836d",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920003.BJ', '300014.SZ', '118025.SH'], 'lookback': 10}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920003.BJ\", \"300014.SZ\", \"118025.SH\"], \"lookback\": 10}",
+  "code_hash": "2db628e3930cfcd5",
+  "created_at": "1794288105.0",
+  "strategy_name": "合成策略样本 005（ai）"
+ },
+ {
+  "id": "01dc6054f16a",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300010.SZ', '300009.SZ', '110043.SH'], 'lookback': 11}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300010.SZ\", \"300009.SZ\", \"110043.SH\"], \"lookback\": 11}",
+  "code_hash": "0016a9039ad5e188",
+  "created_at": "1794288106.0",
+  "strategy_name": "合成策略样本 006（ai）"
+ },
+ {
+  "id": "bf7be128c7d4",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600030.SH', '000023.SZ', '113050.SH'], 'lookback': 12}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600030.SH\", \"000023.SZ\", \"113050.SH\"], \"lookback\": 12}",
+  "code_hash": "bb31b875e05aae20",
+  "created_at": "1794288107.0",
+  "strategy_name": "合成策略样本 007（ai）"
+ },
+ {
+  "id": "f3bc82209733",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600020.SH', '688001.SH', '600021.SH'], 'lookback': 13}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600020.SH\", \"688001.SH\", \"600021.SH\"], \"lookback\": 13}",
+  "code_hash": "ec7768694219fd9c",
+  "created_at": "1794288108.0",
+  "strategy_name": "合成策略样本 008（ai）"
+ },
+ {
+  "id": "4dc776a81b9a",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300004.SZ', '600039.SH', '600024.SH'], 'lookback': 14}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300004.SZ\", \"600039.SH\", \"600024.SH\"], \"lookback\": 14}",
+  "code_hash": "b8006f4b29866e7d",
+  "created_at": "1794288109.0",
+  "strategy_name": "合成策略样本 009（ai）"
+ },
+ {
+  "id": "4e90553f9801",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000020.SZ', '920024.BJ', '000014.SZ'], 'lookback': 15}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000020.SZ\", \"920024.BJ\", \"000014.SZ\"], \"lookback\": 15}",
+  "code_hash": "aaa37e9ba139fdbb",
+  "created_at": "1794288110.0",
+  "strategy_name": "合成策略样本 010（ai）"
+ },
+ {
+  "id": "8d26d2f8b050",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300015.SZ', '600001.SH', '300010.SZ'], 'lookback': 16}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300015.SZ\", \"600001.SH\", \"300010.SZ\"], \"lookback\": 16}",
+  "code_hash": "7ae2557e85556c54",
+  "created_at": "1794288111.0",
+  "strategy_name": "合成策略样本 011（ai）"
+ },
+ {
+  "id": "b6b3be77081f",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688014.SH', '920015.BJ', '300031.SZ'], 'lookback': 17}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688014.SH\", \"920015.BJ\", \"300031.SZ\"], \"lookback\": 17}",
+  "code_hash": "d70eed1fc896abde",
+  "created_at": "1794288112.0",
+  "strategy_name": "合成策略样本 012（ai）"
+ },
+ {
+  "id": "959b91529855",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600007.SH', '000016.SZ', '000011.SZ'], 'lookback': 18}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600007.SH\", \"000016.SZ\", \"000011.SZ\"], \"lookback\": 18}",
+  "code_hash": "4f3943d1efaab83d",
+  "created_at": "1794288113.0",
+  "strategy_name": "合成策略样本 013（ai）"
+ },
+ {
+  "id": "877b597a0124",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920008.BJ', '000005.SZ', '600034.SH'], 'lookback': 19}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920008.BJ\", \"000005.SZ\", \"600034.SH\"], \"lookback\": 19}",
+  "code_hash": "0f4b0e0bd4ecf26b",
+  "created_at": "1794288114.0",
+  "strategy_name": "合成策略样本 014（ai）"
+ },
+ {
+  "id": "083bc8089ae2",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000028.SZ', '920009.BJ', '300015.SZ'], 'lookback': 20}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000028.SZ\", \"920009.BJ\", \"300015.SZ\"], \"lookback\": 20}",
+  "code_hash": "8afb873ce26ce17a",
+  "created_at": "1794288115.0",
+  "strategy_name": "合成策略样本 015（ai）"
+ },
+ {
+  "id": "cb51c275c760",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300016.SZ', '300019.SZ', '300032.SZ'], 'lookback': 21}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300016.SZ\", \"300019.SZ\", \"300032.SZ\"], \"lookback\": 21}",
+  "code_hash": "16a8d371221a099c",
+  "created_at": "1794288116.0",
+  "strategy_name": "合成策略样本 016（ai）"
+ },
+ {
+  "id": "569c0a2338d8",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688030.SH', '920020.BJ', '300038.SZ'], 'lookback': 22}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688030.SH\", \"920020.BJ\", \"300038.SZ\"], \"lookback\": 22}",
+  "code_hash": "508862427d2b5bb6",
+  "created_at": "1794288117.0",
+  "strategy_name": "合成策略样本 017（ai）"
+ },
+ {
+  "id": "0ebb0a61cd52",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300031.SZ', '000028.SZ', '688013.SH'], 'lookback': 23}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300031.SZ\", \"000028.SZ\", \"688013.SH\"], \"lookback\": 23}",
+  "code_hash": "4666e878a3395aac",
+  "created_at": "1794288118.0",
+  "strategy_name": "合成策略样本 018（ai）"
+ },
+ {
+  "id": "9daf2fae4376",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600006.SH', '000017.SZ', '920004.BJ'], 'lookback': 24}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600006.SH\", \"000017.SZ\", \"920004.BJ\"], \"lookback\": 24}",
+  "code_hash": "ede971c6629f0f9e",
+  "created_at": "1794288119.0",
+  "strategy_name": "合成策略样本 019（ai）"
+ },
+ {
+  "id": "bc86cf44dfac",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920027.BJ', '000023.SZ', '300040.SZ'], 'lookback': 5}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920027.BJ\", \"000023.SZ\", \"300040.SZ\"], \"lookback\": 5}",
+  "code_hash": "8c14ef14b4b54e09",
+  "created_at": "1794288120.0",
+  "strategy_name": "合成策略样本 020（ai）"
+ },
+ {
+  "id": "c2eeed7607b6",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688015.SH', '688001.SH', '300022.SZ'], 'lookback': 6}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688015.SH\", \"688001.SH\", \"300022.SZ\"], \"lookback\": 6}",
+  "code_hash": "de053613c9e1e730",
+  "created_at": "1794288121.0",
+  "strategy_name": "合成策略样本 021（ai）"
+ },
+ {
+  "id": "f06aa4697786",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688004.SH', '300039.SZ', '600030.SH'], 'lookback': 7}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688004.SH\", \"300039.SZ\", \"600030.SH\"], \"lookback\": 7}",
+  "code_hash": "784abf4a19262234",
+  "created_at": "1794288122.0",
+  "strategy_name": "合成策略样本 022（ai）"
+ },
+ {
+  "id": "d907aa9543e2",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920020.BJ', '688008.SH', '920001.BJ'], 'lookback': 8}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920020.BJ\", \"688008.SH\", \"920001.BJ\"], \"lookback\": 8}",
+  "code_hash": "0368285d3d87b520",
+  "created_at": "1794288123.0",
+  "strategy_name": "合成策略样本 023（ai）"
+ },
+ {
+  "id": "8ed08f04b190",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300013.SZ', '920028.BJ', '600020.SH'], 'lookback': 9}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300013.SZ\", \"920028.BJ\", \"600020.SH\"], \"lookback\": 9}",
+  "code_hash": "177e654615583613",
+  "created_at": "1794288124.0",
+  "strategy_name": "合成策略样本 024（ai）"
+ },
+ {
+  "id": "0154f8667231",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300021.SZ', '600031.SH', '300039.SZ'], 'lookback': 10}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300021.SZ\", \"600031.SH\", \"300039.SZ\"], \"lookback\": 10}",
+  "code_hash": "d0f9b3a4d7d2079d",
+  "created_at": "1794288125.0",
+  "strategy_name": "合成策略样本 025（ai）"
+ },
+ {
+  "id": "c29bd26c2a8f",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300008.SZ', '000040.SZ', '600025.SH'], 'lookback': 11}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300008.SZ\", \"000040.SZ\", \"600025.SH\"], \"lookback\": 11}",
+  "code_hash": "31f5c0ee5f5002b9",
+  "created_at": "1794288126.0",
+  "strategy_name": "合成策略样本 026（ai）"
+ },
+ {
+  "id": "f0c8aac3b9c7",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000007.SZ', '000039.SZ', '000010.SZ'], 'lookback': 12}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000007.SZ\", \"000039.SZ\", \"000010.SZ\"], \"lookback\": 12}",
+  "code_hash": "908d43fb366cdb6f",
+  "created_at": "1794288127.0",
+  "strategy_name": "合成策略样本 027（ai）"
+ },
+ {
+  "id": "ab65f313809b",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000028.SZ', '600002.SH', '688028.SH'], 'lookback': 13}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000028.SZ\", \"600002.SH\", \"688028.SH\"], \"lookback\": 13}",
+  "code_hash": "b06ef89813b2b636",
+  "created_at": "1794288128.0",
+  "strategy_name": "合成策略样本 028（ai）"
+ },
+ {
+  "id": "d5c7471a95ca",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300021.SZ', '300016.SZ', '688003.SH'], 'lookback': 14}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300021.SZ\", \"300016.SZ\", \"688003.SH\"], \"lookback\": 14}",
+  "code_hash": "86e63c134ad57a85",
+  "created_at": "1794288129.0",
+  "strategy_name": "合成策略样本 029（ai）"
+ },
+ {
+  "id": "b2000178bcae",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000039.SZ', '300001.SZ', '600008.SH'], 'lookback': 15}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000039.SZ\", \"300001.SZ\", \"600008.SH\"], \"lookback\": 15}",
+  "code_hash": "8af0aa151f5319ef",
+  "created_at": "1794288130.0",
+  "strategy_name": "合成策略样本 030（ai）"
+ },
+ {
+  "id": "e347d060b809",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688002.SH', '920024.BJ', '688019.SH'], 'lookback': 16}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688002.SH\", \"920024.BJ\", \"688019.SH\"], \"lookback\": 16}",
+  "code_hash": "da4ba477712746a7",
+  "created_at": "1794288131.0",
+  "strategy_name": "合成策略样本 031（ai）"
+ },
+ {
+  "id": "973f6e916f2e",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600035.SH', '300026.SZ', '920009.BJ'], 'lookback': 17}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600035.SH\", \"300026.SZ\", \"920009.BJ\"], \"lookback\": 17}",
+  "code_hash": "3cb24e97e2ab53e3",
+  "created_at": "1794288132.0",
+  "strategy_name": "合成策略样本 032（ai）"
+ },
+ {
+  "id": "7a01bcc81891",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688027.SH', '688023.SH', '600033.SH'], 'lookback': 18}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688027.SH\", \"688023.SH\", \"600033.SH\"], \"lookback\": 18}",
+  "code_hash": "9d43913ba6b1bbc9",
+  "created_at": "1794288133.0",
+  "strategy_name": "合成策略样本 033（ai）"
+ },
+ {
+  "id": "6d0ba1c169d3",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688013.SH', '920026.BJ', '920021.BJ'], 'lookback': 19}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688013.SH\", \"920026.BJ\", \"920021.BJ\"], \"lookback\": 19}",
+  "code_hash": "30770069a605b7ff",
+  "created_at": "1794288134.0",
+  "strategy_name": "合成策略样本 034（ai）"
+ },
+ {
+  "id": "6eb416ef6ecc",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688018.SH', '688012.SH', '688002.SH'], 'lookback': 20}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688018.SH\", \"688012.SH\", \"688002.SH\"], \"lookback\": 20}",
+  "code_hash": "1b77bfe4167c8c06",
+  "created_at": "1794288135.0",
+  "strategy_name": "合成策略样本 035（ai）"
+ },
+ {
+  "id": "01e57c19fff4",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000017.SZ', '688006.SH', '600026.SH'], 'lookback': 21}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000017.SZ\", \"688006.SH\", \"600026.SH\"], \"lookback\": 21}",
+  "code_hash": "bf7f6fe397de29df",
+  "created_at": "1794288136.0",
+  "strategy_name": "合成策略样本 036（ai）"
+ },
+ {
+  "id": "2b22c9cf14f7",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300009.SZ', '600017.SH', '300018.SZ'], 'lookback': 22}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300009.SZ\", \"600017.SH\", \"300018.SZ\"], \"lookback\": 22}",
+  "code_hash": "35393c09beb7719a",
+  "created_at": "1794288137.0",
+  "strategy_name": "合成策略样本 037（ai）"
+ },
+ {
+  "id": "22ca943ccd4f",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000038.SZ', '000024.SZ', '688030.SH'], 'lookback': 23}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000038.SZ\", \"000024.SZ\", \"688030.SH\"], \"lookback\": 23}",
+  "code_hash": "af78fba8335cbc93",
+  "created_at": "1794288138.0",
+  "strategy_name": "合成策略样本 038（ai）"
+ },
+ {
+  "id": "38680fbdbd19",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000025.SZ', '920017.BJ', '600007.SH'], 'lookback': 24}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000025.SZ\", \"920017.BJ\", \"600007.SH\"], \"lookback\": 24}",
+  "code_hash": "1bd2a10a8605e74b",
+  "created_at": "1794288139.0",
+  "strategy_name": "合成策略样本 039（ai）"
+ },
+ {
+  "id": "6674c66967f1",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600011.SH', '920004.BJ', '000021.SZ'], 'lookback': 5}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600011.SH\", \"920004.BJ\", \"000021.SZ\"], \"lookback\": 5}",
+  "code_hash": "1e30ec38c2fc05af",
+  "created_at": "1794288140.0",
+  "strategy_name": "合成策略样本 040（ai）"
+ },
+ {
+  "id": "106bda71511a",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000004.SZ', '920011.BJ', '920010.BJ'], 'lookback': 6}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000004.SZ\", \"920011.BJ\", \"920010.BJ\"], \"lookback\": 6}",
+  "code_hash": "57af9a912a63961a",
+  "created_at": "1794288141.0",
+  "strategy_name": "合成策略样本 041（ai）"
+ },
+ {
+  "id": "734e694525b2",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300039.SZ', '920003.BJ', '688025.SH'], 'lookback': 7}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300039.SZ\", \"920003.BJ\", \"688025.SH\"], \"lookback\": 7}",
+  "code_hash": "878a181940718196",
+  "created_at": "1794288142.0",
+  "strategy_name": "合成策略样本 042（ai）"
+ },
+ {
+  "id": "361d81bca61c",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600030.SH', '688003.SH', '688007.SH'], 'lookback': 8}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600030.SH\", \"688003.SH\", \"688007.SH\"], \"lookback\": 8}",
+  "code_hash": "abd4fc5317a03555",
+  "created_at": "1794288143.0",
+  "strategy_name": "合成策略样本 043（ai）"
+ },
+ {
+  "id": "f7cce8c10d7a",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920006.BJ', '920024.BJ', '000039.SZ'], 'lookback': 9}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920006.BJ\", \"920024.BJ\", \"000039.SZ\"], \"lookback\": 9}",
+  "code_hash": "7fbde5624d869907",
+  "created_at": "1794288144.0",
+  "strategy_name": "合成策略样本 044（ai）"
+ },
+ {
+  "id": "29f90ffdd3cd",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920023.BJ', '000038.SZ', '600016.SH'], 'lookback': 10}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920023.BJ\", \"000038.SZ\", \"600016.SH\"], \"lookback\": 10}",
+  "code_hash": "ab93584a9a7fe95b",
+  "created_at": "1794288145.0",
+  "strategy_name": "合成策略样本 045（ai）"
+ },
+ {
+  "id": "c0969fa54255",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920018.BJ', '000027.SZ', '688007.SH'], 'lookback': 11}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920018.BJ\", \"000027.SZ\", \"688007.SH\"], \"lookback\": 11}",
+  "code_hash": "7c90828f85ae5986",
+  "created_at": "1794288146.0",
+  "strategy_name": "合成策略样本 046（ai）"
+ },
+ {
+  "id": "b873b68a8a67",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600020.SH', '600012.SH', '000039.SZ'], 'lookback': 12}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600020.SH\", \"600012.SH\", \"000039.SZ\"], \"lookback\": 12}",
+  "code_hash": "bb3d695eaae64d04",
+  "created_at": "1794288147.0",
+  "strategy_name": "合成策略样本 047（ai）"
+ },
+ {
+  "id": "a617d6a108c2",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920030.BJ', '688017.SH', '920014.BJ'], 'lookback': 13}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920030.BJ\", \"688017.SH\", \"920014.BJ\"], \"lookback\": 13}",
+  "code_hash": "d1fe9b242336b20a",
+  "created_at": "1794288148.0",
+  "strategy_name": "合成策略样本 048（ai）"
+ },
+ {
+  "id": "0bb1fbd06b4e",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600016.SH', '920029.BJ', '000012.SZ'], 'lookback': 14}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600016.SH\", \"920029.BJ\", \"000012.SZ\"], \"lookback\": 14}",
+  "code_hash": "74d6fdbdb7118609",
+  "created_at": "1794288149.0",
+  "strategy_name": "合成策略样本 049（ai）"
+ },
+ {
+  "id": "8908dcd96462",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600014.SH', '920007.BJ', '688016.SH'], 'lookback': 15}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600014.SH\", \"920007.BJ\", \"688016.SH\"], \"lookback\": 15}",
+  "code_hash": "af899c48f21d70ec",
+  "created_at": "1794288150.0",
+  "strategy_name": "合成策略样本 050（ai）"
+ },
+ {
+  "id": "727f25dfd716",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000016.SZ', '600012.SH', '600010.SH'], 'lookback': 16}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000016.SZ\", \"600012.SH\", \"600010.SH\"], \"lookback\": 16}",
+  "code_hash": "96643e02ad417319",
+  "created_at": "1794288151.0",
+  "strategy_name": "合成策略样本 051（ai）"
+ },
+ {
+  "id": "d54b5e774302",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000012.SZ', '300020.SZ', '000019.SZ'], 'lookback': 17}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000012.SZ\", \"300020.SZ\", \"000019.SZ\"], \"lookback\": 17}",
+  "code_hash": "7b18871683b58db4",
+  "created_at": "1794288152.0",
+  "strategy_name": "合成策略样本 052（ai）"
+ },
+ {
+  "id": "48f833cb2852",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000016.SZ', '000003.SZ', '920016.BJ'], 'lookback': 18}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000016.SZ\", \"000003.SZ\", \"920016.BJ\"], \"lookback\": 18}",
+  "code_hash": "27949c0d233e6a19",
+  "created_at": "1794288153.0",
+  "strategy_name": "合成策略样本 053（ai）"
+ },
+ {
+  "id": "fb6af1daffb3",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688010.SH', '688020.SH', '920026.BJ'], 'lookback': 19}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688010.SH\", \"688020.SH\", \"920026.BJ\"], \"lookback\": 19}",
+  "code_hash": "fb12afd549ea030e",
+  "created_at": "1794288154.0",
+  "strategy_name": "合成策略样本 054（ai）"
+ },
+ {
+  "id": "08b6f23d087f",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000003.SZ', '000037.SZ', '000036.SZ'], 'lookback': 20}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000003.SZ\", \"000037.SZ\", \"000036.SZ\"], \"lookback\": 20}",
+  "code_hash": "548f949232364ac3",
+  "created_at": "1794288155.0",
+  "strategy_name": "合成策略样本 055（ai）"
+ },
+ {
+  "id": "e6e459ee891a",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000030.SZ', '000005.SZ', '920029.BJ'], 'lookback': 21}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000030.SZ\", \"000005.SZ\", \"920029.BJ\"], \"lookback\": 21}",
+  "code_hash": "9f73ac997b164a04",
+  "created_at": "1794288156.0",
+  "strategy_name": "合成策略样本 056（ai）"
+ },
+ {
+  "id": "4f2ad8f6f2eb",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688014.SH', '600021.SH', '688012.SH'], 'lookback': 22}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688014.SH\", \"600021.SH\", \"688012.SH\"], \"lookback\": 22}",
+  "code_hash": "1686cb8641510335",
+  "created_at": "1794288157.0",
+  "strategy_name": "合成策略样本 057（ai）"
+ },
+ {
+  "id": "28550160ada7",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600030.SH', '688023.SH', '688027.SH'], 'lookback': 23}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600030.SH\", \"688023.SH\", \"688027.SH\"], \"lookback\": 23}",
+  "code_hash": "e605004d1daa3fa9",
+  "created_at": "1794288158.0",
+  "strategy_name": "合成策略样本 058（ai）"
+ },
+ {
+  "id": "fda3775e3254",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920010.BJ', '688002.SH', '000030.SZ'], 'lookback': 24}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920010.BJ\", \"688002.SH\", \"000030.SZ\"], \"lookback\": 24}",
+  "code_hash": "01a2b6cbb43ff52a",
+  "created_at": "1794288159.0",
+  "strategy_name": "合成策略样本 059（ai）"
+ },
+ {
+  "id": "696acdd66419",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300001.SZ', '000014.SZ', '688018.SH'], 'lookback': 5}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300001.SZ\", \"000014.SZ\", \"688018.SH\"], \"lookback\": 5}",
+  "code_hash": "8dd590df969fdff2",
+  "created_at": "1794288160.0",
+  "strategy_name": "合成策略样本 060（ai）"
+ },
+ {
+  "id": "7249d18eb9b7",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300035.SZ', '688016.SH', '000020.SZ'], 'lookback': 6}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300035.SZ\", \"688016.SH\", \"000020.SZ\"], \"lookback\": 6}",
+  "code_hash": "770072d9f2f7e5f7",
+  "created_at": "1794288161.0",
+  "strategy_name": "合成策略样本 061（ai）"
+ },
+ {
+  "id": "3d9b67c00001",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000009.SZ', '920021.BJ', '000027.SZ'], 'lookback': 7}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000009.SZ\", \"920021.BJ\", \"000027.SZ\"], \"lookback\": 7}",
+  "code_hash": "bb01247735cd6dd2",
+  "created_at": "1794288162.0",
+  "strategy_name": "合成策略样本 062（ai）"
+ },
+ {
+  "id": "f5cb1c0b9aa6",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300029.SZ', '600027.SH', '920016.BJ'], 'lookback': 8}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300029.SZ\", \"600027.SH\", \"920016.BJ\"], \"lookback\": 8}",
+  "code_hash": "1ce945c241bfce32",
+  "created_at": "1794288163.0",
+  "strategy_name": "合成策略样本 063（ai）"
+ },
+ {
+  "id": "018dbc385cdb",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920008.BJ', '000020.SZ', '600004.SH'], 'lookback': 9}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920008.BJ\", \"000020.SZ\", \"600004.SH\"], \"lookback\": 9}",
+  "code_hash": "283b7b63f4d6360e",
+  "created_at": "1794288164.0",
+  "strategy_name": "合成策略样本 064（ai）"
+ },
+ {
+  "id": "3a3eccd795f2",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688027.SH', '000006.SZ', '000023.SZ'], 'lookback': 10}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688027.SH\", \"000006.SZ\", \"000023.SZ\"], \"lookback\": 10}",
+  "code_hash": "90dea4f527191213",
+  "created_at": "1794288165.0",
+  "strategy_name": "合成策略样本 065（ai）"
+ },
+ {
+  "id": "f76287e302e7",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000036.SZ', '000018.SZ', '300003.SZ'], 'lookback': 11}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000036.SZ\", \"000018.SZ\", \"300003.SZ\"], \"lookback\": 11}",
+  "code_hash": "84656f00957e4cf5",
+  "created_at": "1794288166.0",
+  "strategy_name": "合成策略样本 066（ai）"
+ },
+ {
+  "id": "01a84727358a",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000031.SZ', '000013.SZ', '920003.BJ'], 'lookback': 12}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000031.SZ\", \"000013.SZ\", \"920003.BJ\"], \"lookback\": 12}",
+  "code_hash": "e98818fa472cdcb4",
+  "created_at": "1794288167.0",
+  "strategy_name": "合成策略样本 067（ai）"
+ },
+ {
+  "id": "19347aa28199",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300019.SZ', '300016.SZ', '600015.SH'], 'lookback': 13}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300019.SZ\", \"300016.SZ\", \"600015.SH\"], \"lookback\": 13}",
+  "code_hash": "01ee0f58ff3fa78d",
+  "created_at": "1794288168.0",
+  "strategy_name": "合成策略样本 068（ai）"
+ },
+ {
+  "id": "ccf5f4de4214",
+  "ver": "1",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688026.SH', '600008.SH', '600036.SH'], 'lookback': 14}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688026.SH\", \"600008.SH\", \"600036.SH\"], \"lookback\": 14}",
+  "code_hash": "1542964ec27f1470",
+  "created_at": "1794288169.0",
+  "strategy_name": "合成策略样本 069（ai）"
+ },
+ {
+  "id": "3323f8a39858",
+  "ver": "2",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688012.SH', '000022.SZ', '300031.SZ'], 'lookback': 15}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688012.SH\", \"000022.SZ\", \"300031.SZ\"], \"lookback\": 15}",
+  "code_hash": "1366f6b7824fc4bf",
+  "created_at": "1794288170.0",
+  "strategy_name": "合成策略样本 070（ai）"
+ },
+ {
+  "id": "74f1916b7768",
+  "ver": "3",
+  "source": "ai",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688012.SH', '300015.SZ', '920020.BJ'], 'lookback': 16}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688012.SH\", \"300015.SZ\", \"920020.BJ\"], \"lookback\": 16}",
+  "code_hash": "53075247fdab0495",
+  "created_at": "1794288171.0",
+  "strategy_name": "合成策略样本 071（ai）"
+ },
+ {
+  "id": "4563c869b776",
+  "ver": "1",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920001.BJ', '920011.BJ', '000032.SZ'], 'lookback': 17}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920001.BJ\", \"920011.BJ\", \"000032.SZ\"], \"lookback\": 17}",
+  "code_hash": "eb513bd272dc7e35",
+  "created_at": "1794288172.0",
+  "strategy_name": "合成策略样本 072（optimize）"
+ },
+ {
+  "id": "a361a14446da",
+  "ver": "2",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300019.SZ', '600019.SH', '688022.SH'], 'lookback': 18}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300019.SZ\", \"600019.SH\", \"688022.SH\"], \"lookback\": 18}",
+  "code_hash": "f7bfe249856efaa9",
+  "created_at": "1794288173.0",
+  "strategy_name": "合成策略样本 073（optimize）"
+ },
+ {
+  "id": "acdb73060b2d",
+  "ver": "3",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300011.SZ', '000018.SZ', '920024.BJ'], 'lookback': 19}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300011.SZ\", \"000018.SZ\", \"920024.BJ\"], \"lookback\": 19}",
+  "code_hash": "e8331e3cd1a707d0",
+  "created_at": "1794288174.0",
+  "strategy_name": "合成策略样本 074（optimize）"
+ },
+ {
+  "id": "396fc0a9e7d1",
+  "ver": "1",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688022.SH', '300002.SZ', '000026.SZ'], 'lookback': 20}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688022.SH\", \"300002.SZ\", \"000026.SZ\"], \"lookback\": 20}",
+  "code_hash": "0d9d5b8696bb80cd",
+  "created_at": "1794288175.0",
+  "strategy_name": "合成策略样本 075（optimize）"
+ },
+ {
+  "id": "cd25e70560a9",
+  "ver": "2",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000036.SZ', '600013.SH', '920006.BJ'], 'lookback': 21}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000036.SZ\", \"600013.SH\", \"920006.BJ\"], \"lookback\": 21}",
+  "code_hash": "00a1f88e59dc7324",
+  "created_at": "1794288176.0",
+  "strategy_name": "合成策略样本 076（optimize）"
+ },
+ {
+  "id": "1607fbee8181",
+  "ver": "3",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600021.SH', '688019.SH', '300031.SZ'], 'lookback': 22}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600021.SH\", \"688019.SH\", \"300031.SZ\"], \"lookback\": 22}",
+  "code_hash": "a12a845949a9bbd2",
+  "created_at": "1794288177.0",
+  "strategy_name": "合成策略样本 077（optimize）"
+ },
+ {
+  "id": "84ba52865e91",
+  "ver": "1",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920026.BJ', '300040.SZ', '600009.SH'], 'lookback': 23}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920026.BJ\", \"300040.SZ\", \"600009.SH\"], \"lookback\": 23}",
+  "code_hash": "88605e1afcbb3bd1",
+  "created_at": "1794288178.0",
+  "strategy_name": "合成策略样本 078（optimize）"
+ },
+ {
+  "id": "cbd70595800e",
+  "ver": "2",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000029.SZ', '300039.SZ', '920003.BJ'], 'lookback': 24}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000029.SZ\", \"300039.SZ\", \"920003.BJ\"], \"lookback\": 24}",
+  "code_hash": "ecac1c313abcd0bb",
+  "created_at": "1794288179.0",
+  "strategy_name": "合成策略样本 079（optimize）"
+ },
+ {
+  "id": "b72958739a90",
+  "ver": "3",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['300002.SZ', '300029.SZ', '600032.SH'], 'lookback': 5}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"300002.SZ\", \"300029.SZ\", \"600032.SH\"], \"lookback\": 5}",
+  "code_hash": "110ce2929489c5f8",
+  "created_at": "1794288180.0",
+  "strategy_name": "合成策略样本 080（optimize）"
+ },
+ {
+  "id": "456887cc5437",
+  "ver": "1",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600020.SH', '300016.SZ', '000005.SZ'], 'lookback': 6}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600020.SH\", \"300016.SZ\", \"000005.SZ\"], \"lookback\": 6}",
+  "code_hash": "6ac2c2fae46ef82f",
+  "created_at": "1794288181.0",
+  "strategy_name": "合成策略样本 081（optimize）"
+ },
+ {
+  "id": "26203b17aca9",
+  "ver": "2",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600032.SH', '688016.SH', '920008.BJ'], 'lookback': 7}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600032.SH\", \"688016.SH\", \"920008.BJ\"], \"lookback\": 7}",
+  "code_hash": "f399b1249792d167",
+  "created_at": "1794288182.0",
+  "strategy_name": "合成策略样本 082（optimize）"
+ },
+ {
+  "id": "330083af12ce",
+  "ver": "3",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['920015.BJ', '300037.SZ', '600038.SH'], 'lookback': 8}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"920015.BJ\", \"300037.SZ\", \"600038.SH\"], \"lookback\": 8}",
+  "code_hash": "52ea388d3c81d1d4",
+  "created_at": "1794288183.0",
+  "strategy_name": "合成策略样本 083（optimize）"
+ },
+ {
+  "id": "b24a6bdd6bf3",
+  "ver": "1",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600005.SH', '688005.SH', '300015.SZ'], 'lookback': 9}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600005.SH\", \"688005.SH\", \"300015.SZ\"], \"lookback\": 9}",
+  "code_hash": "bafd3a6d46cce27d",
+  "created_at": "1794288184.0",
+  "strategy_name": "合成策略样本 084（optimize）"
+ },
+ {
+  "id": "291dbef2ba6e",
+  "ver": "2",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000021.SZ', '920013.BJ', '688010.SH'], 'lookback': 10}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000021.SZ\", \"920013.BJ\", \"688010.SH\"], \"lookback\": 10}",
+  "code_hash": "8e5fa924e804f5b4",
+  "created_at": "1794288185.0",
+  "strategy_name": "合成策略样本 085（optimize）"
+ },
+ {
+  "id": "29ae6eaff71c",
+  "ver": "3",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['688014.SH', '600027.SH', '300029.SZ'], 'lookback': 11}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"688014.SH\", \"600027.SH\", \"300029.SZ\"], \"lookback\": 11}",
+  "code_hash": "a2933e974a651d7b",
+  "created_at": "1794288186.0",
+  "strategy_name": "合成策略样本 086（optimize）"
+ },
+ {
+  "id": "50cb62866fe0",
+  "ver": "1",
+  "source": "optimize",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['000034.SZ', '600027.SH', '300003.SZ'], 'lookback': 12}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"000034.SZ\", \"600027.SH\", \"300003.SZ\"], \"lookback\": 12}",
+  "code_hash": "b24a5442d807b4b6",
+  "created_at": "1794288187.0",
+  "strategy_name": "合成策略样本 087（optimize）"
+ },
+ {
+  "id": "34837515b45e",
+  "ver": "2",
+  "source": "fix",
+  "code": "import pandas as pd\n\nSTRATEGY_PARAMS = {'universe': ['600029.SH', '920021.BJ', '300021.SZ'], 'lookback': 13}\n\n_state = {\"rebalance\": 0, \"last\": None}\n\n\ndef handle_bar(ctx, data):\n    code = STRATEGY_PARAMS[\"universe\"][0]\n    hist = ctx.history(code, 5)\n    if len(hist) < 5:\n        return\n    _state[\"rebalance\"] += 1\n    _state[\"last\"] = hist[-1]\n",
+  "params_json": "{\"universe\": [\"600029.SH\", \"920021.BJ\", \"300021.SZ\"], \"lookback\": 13}",
+  "code_hash": "b0a753fcc3e6e005",
+  "created_at": "1794288188.0",
+  "strategy_name": "合成策略样本 088（fix）"
+ }
+]

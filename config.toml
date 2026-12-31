@@ -1,0 +1,61 @@
+# Vibe-Trading-GAOS 配置文件
+#
+# 所有地址、凭据、并发与限额都集中在这里；不要把真实密钥提交到仓库。
+# 本文件受版本管理，请只保留示例/空值；真实密钥建议写入同目录 config.local.toml（已 gitignore，
+# 会按 section 深合并覆盖本文件），或通过 VQ_* 环境变量注入（优先级最高）。
+
+[server]
+host = "127.0.0.1"
+port = 8899
+log_level = "INFO"
+# 为空表示只输出到控制台；示例：log_file = "logs/vibequant.log"
+log_file = ""
+# 日志文件滚动上限（MB）与保留份数
+log_max_mb = 10
+log_backup = 5
+
+[storage]
+# 本地 SQLite 单文件库（业务数据 + 行情缓存），首次启动自动创建，无需数据库服务
+path = "data/vibequant.db"
+
+[data]
+# 聚源 MCP 数据源端点；token 可内嵌在 URL 的 ?token= 中，也可在页面「数据源」里填写。
+# 注册地址：https://ufe.gildata.com/allInDataTest/gildata-personal-center/#/register?channelId=289044432014896
+mcp_url = "https://api.gildata.com/mcp-servers/aidata-assistant-srv-data"
+# 细化数据集端点（具名工具，行情/财务等实际取数走这里）
+mcp_api_url = "https://api.gildata.com/mcp-servers/aidata-assistant-srv-api"
+# 香农风险管理 MCP 端点与工具名（风险诊断功能）
+shannon_url = "https://api.gildata.com/mcp-servers/aidata-assistant-srv-tool"
+shannon_tool = "ShannonAnalyze"
+# 个人密钥：mcp_token 同时用于数据源与细化数据集端点；shannon_token 用于风险诊断端点。
+# 也可把 ?token= 直接写进上面的 URL；页面「数据源」里填写的密钥优先于这里。
+mcp_token = ""
+shannon_token = ""
+# MCP 并发取数线程数 / 动态选股候选池上限
+mcp_concurrency = 6
+max_universe = 30
+
+[llm]
+# 任意 OpenAI 兼容接口（DeepSeek / Qwen / 豆包等）；留空仍可使用演示模板与回测
+base_url = ""
+api_key = ""
+model = "deepseek-chat"
+thinking = true
+
+[security]
+# 内置管理员初始口令；首次启动创建管理员账号，请立即修改
+admin_password = "admin"
+# 免登录快捷入口 /?phone=，仅供演示，生产不得开启
+entry_enabled = false
+# 非空时 /api/* 请求须带 X-VQ-Token 或 ?token=
+api_token = ""
+
+[report]
+# 风险诊断 HTML 报告的外部字体样式表；留空则只使用系统字体
+fonts_url = "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Figtree:wght@400;500&display=swap"
+
+[limits]
+max_concurrent_gen = 2
+max_concurrent_bt = 3
+backtest_timeout = 600
+shadow_timeout = 300

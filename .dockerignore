@@ -1,0 +1,27 @@
+# 构建上下文只保留运行所需文件
+.git/
+.github/
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+docs/
+tests/
+scripts/
+data/
+logs/
+dist/
+*.md
+!static/**/*.md
+.env
+.env.*
+config.local.toml
+*.db
+*.tar
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+mobile/node_modules/
+mobile/dist/
+mobile/mock/

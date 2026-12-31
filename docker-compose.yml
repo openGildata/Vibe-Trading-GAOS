@@ -1,0 +1,19 @@
+# 本地/单机部署：单个应用容器（内置 SQLite 本地存储）。
+# 配置集中在 config.toml；如需环境变量覆盖，可在同目录放 .env 并取消 env_file。
+# 用法：docker compose up -d --build
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8899}:8899"
+    environment:
+      VQ_HOST: 0.0.0.0
+      VQ_PORT: "8899"
+      VQ_DB_PATH: /app/data/vibequant.db
+    # env_file:
+    #   - .env
+    volumes:
+      - ./config.toml:/app/config.toml:ro
+      - ./data:/app/data

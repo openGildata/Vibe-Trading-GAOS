@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.tar   binary
+
+# 生成的依赖锁文件与第三方压缩产物不参与语言统计
+mobile/package-lock.json linguist-generated=true
+static/vendor/*.js linguist-vendored=true
+tests/fixtures/market/*.csv linguist-generated=true
+tests/fixtures/market/manifest.json linguist-generated=true
